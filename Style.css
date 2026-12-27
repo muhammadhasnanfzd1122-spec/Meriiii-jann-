@@ -1,0 +1,560 @@
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  background: #100a10;
+  color: #f8eef2;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 300;
+}
+
+.ambient {
+  position: fixed;
+  width: 440px;
+  height: 440px;
+  border-radius: 50%;
+  filter: blur(110px);
+  opacity: .19;
+  background: #963d61;
+  top: -230px;
+  left: -190px;
+  pointer-events: none;
+}
+
+.stars {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* PAGE SYSTEM */
+
+#book {
+  height: 100svh;
+  width: 100vw;
+  position: relative;
+}
+
+.page {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 58px 8vw 100px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(9%);
+  transition:
+    opacity .42s ease,
+    transform .52s ease,
+    visibility .42s;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.page.active {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(0);
+  z-index: 2;
+}
+
+/* HEADINGS */
+
+.kicker,
+.eyebrow,
+.bottom {
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #d2a0b1;
+}
+
+.kicker {
+  position: absolute;
+  top: 28px;
+  left: 0;
+  width: 100%;
+}
+
+.eyebrow {
+  margin: 0 0 18px;
+}
+
+.page h2 {
+  font:
+    400 clamp(36px, 7vw, 68px)/1.12
+    'Playfair Display', serif;
+  margin: 0 0 20px;
+}
+
+.page h2 i,
+h1 i {
+  color: #d89bad;
+  font-weight: 400;
+}
+
+/* INTRO */
+
+.cover {
+  background:
+    radial-gradient(
+      ellipse at center,
+      #3a1b2a,
+      #100a10 75%
+    );
+}
+
+.cover h1 {
+  font:
+    400 clamp(65px, 12vw, 110px)/.98
+    'Playfair Display', serif;
+  margin: 0;
+}
+
+.heart {
+  font: 72px Georgia;
+  color: #d88da5;
+  text-shadow: 0 0 38px #d88da577;
+  margin: 0 0 20px;
+}
+
+.intro {
+  font: italic 16px/1.8 'Playfair Display', serif;
+  color: #c7b3bd;
+  margin: 22px 0 30px;
+}
+
+.bottom {
+  position: absolute;
+  bottom: 30px;
+}
+
+/* BUTTONS */
+
+.primary {
+  border: 1px solid #d39aaa;
+  background: linear-gradient(
+    110deg,
+    #dba3b3,
+    #b96e87
+  );
+  color: #21131b;
+  padding: 15px 24px;
+  min-width: 220px;
+  font: 600 10px 'DM Sans';
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px #c77e9638;
+}
+
+/* PASSWORD */
+
+.lock {
+  background:
+    radial-gradient(
+      ellipse at center,
+      #301a27,
+      #100a10 70%
+    );
+}
+
+.lock input {
+  width: min(100%, 280px);
+  padding: 16px;
+  text-align: center;
+  letter-spacing: 12px;
+  background: #170f16;
+  border: 1px solid #795263;
+  color: white;
+  font-size: 22px;
+  outline: none;
+  margin: 18px 0 12px;
+}
+
+.lock input:focus {
+  border-color: #e0a9ba;
+}
+
+.soft {
+  font-size: 12px;
+  line-height: 1.9;
+  color: #bbaab3;
+  max-width: 460px;
+}
+
+#error {
+  height: 15px;
+  color: #f1a6b5;
+  font-size: 11px;
+}
+
+.back {
+  border: 0;
+  background: none;
+  color: #c49bab;
+  margin-top: 15px;
+  font-size: 11px;
+}
+
+/* STORY PAGES */
+
+.copy {
+  font-size: 13px;
+  line-height: 2.05;
+  color: #c3b2ba;
+  max-width: 590px;
+  margin: 8px auto 25px;
+}
+
+.date {
+  border-top: 1px solid #805467;
+  border-bottom: 1px solid #805467;
+  padding: 17px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-top: 8px;
+}
+
+.date small {
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #d2a0b1;
+}
+
+.date strong {
+  font: 40px 'Playfair Display';
+  color: #f1dce4;
+}
+
+.date strong i {
+  color: #d99caf;
+}
+
+.timepage {
+  background:
+    radial-gradient(
+      ellipse at center,
+      #392031,
+      #100a10 70%
+    );
+}
+
+.time {
+  font:
+    clamp(80px, 18vw, 145px)
+    'Playfair Display';
+  color: #f0dce4;
+  margin: 12px;
+}
+
+.time small {
+  font: 14px 'DM Sans';
+  letter-spacing: 3px;
+  color: #d99caf;
+}
+
+/* QUOTES */
+
+.page blockquote {
+  font: italic 17px/1.8 'Playfair Display', serif;
+  color: #e5c5d0;
+  border-left: 1px solid #bd7e94;
+  padding: 8px 0 8px 18px;
+  margin: 18px 0 0;
+  text-align: left;
+}
+
+/* PHOTO PAGES */
+
+.photo {
+  background:
+    radial-gradient(
+      ellipse at center,
+      #321b29,
+      #100a10 75%
+    );
+}
+
+.portrait {
+  height: min(42vh, 410px);
+  width: min(72vw, 320px);
+  padding: 7px;
+  background: #291923;
+  border: 1px solid #a66a80;
+  box-shadow: 0 20px 65px #0009;
+  position: relative;
+}
+
+.portrait img {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.photo-index {
+  position: absolute;
+  bottom: 78px;
+  color: #c99aaa;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+/* COUPLE PHOTO */
+
+.couple {
+  background:
+    radial-gradient(
+      ellipse at center,
+      #482235,
+      #100a10 75%
+    );
+}
+
+.together {
+  height: min(43vh, 430px);
+  width: min(86vw, 650px);
+  padding: 8px;
+  border: 1px solid #d5a1b2;
+  background: #21131d;
+  position: relative;
+  box-shadow: 0 25px 80px #0009;
+}
+
+.together img {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  background: #140d13;
+}
+
+/* LETTER */
+
+.letter {
+  background: #1a1119;
+}
+
+.letter article {
+  width: min(100%, 690px);
+  max-height: calc(100svh - 145px);
+  overflow-y: auto;
+  text-align: left;
+  padding: clamp(24px, 5vw, 52px);
+  background: #eee2df;
+  color: #392832;
+  box-shadow: 0 20px 70px #0008;
+}
+
+.letter article h2 {
+  font-size: clamp(32px, 6vw, 50px);
+  color: #3d2932;
+  margin: 25px 0;
+}
+
+.letter article h2 i {
+  color: #a65e77;
+}
+
+.letter article p {
+  font-size: 13px;
+  line-height: 1.9;
+  color: #59464d;
+}
+
+.letter article .ending {
+  font: italic 19px/1.7 'Playfair Display';
+  color: #984f6b;
+}
+
+.sign {
+  text-align: right;
+  font: italic 17px 'Playfair Display';
+  color: #984f6b;
+}
+
+/* ENDING */
+
+.finalpage {
+  background:
+    radial-gradient(
+      ellipse at center,
+      #402033,
+      #100a10 72%
+    );
+}
+
+.final-line {
+  font: italic 22px 'Playfair Display';
+  color: #e8bdca;
+  margin: 25px 0;
+}
+
+/* NAVIGATION */
+
+.controls {
+  position: fixed;
+  bottom: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 8px 13px;
+  background: #160f16e8;
+  border: 1px solid #ffffff20;
+}
+
+.controls button {
+  width: 35px;
+  height: 35px;
+  border: 1px solid #765064;
+  background: transparent;
+  color: #e6b9c7;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.controls button:disabled {
+  opacity: .25;
+}
+
+.meter {
+  width: 105px;
+}
+
+.track {
+  height: 2px;
+  background: #513643;
+}
+
+.track span {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: #d69bad;
+  transition: width .3s;
+}
+
+.meter small {
+  display: block;
+  text-align: center;
+  font-size: 8px;
+  color: #bca4ae;
+  margin-top: 5px;
+}
+
+.hint {
+  position: fixed;
+  bottom: 76px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 9;
+  color: #9e8290;
+  font-size: 8px;
+  letter-spacing: 2px;
+  white-space: nowrap;
+}
+
+/* MOBILE */
+
+@media(max-width:600px) {
+
+  .page {
+    padding: 58px 7vw 96px;
+  }
+
+  .kicker {
+    top: 22px;
+    font-size: 8px;
+    letter-spacing: 1.5px;
+  }
+
+  .copy {
+    font-size: 12px;
+  }
+
+  .portrait {
+    height: 37vh;
+    width: min(72vw, 300px);
+  }
+
+  .together {
+    height: 38vh;
+  }
+
+  .letter article {
+    max-height: calc(100svh - 145px);
+    padding: 25px 22px;
+  }
+
+  .letter article p {
+    font-size: 12px;
+  }
+
+  .controls {
+    gap: 11px;
+  }
+
+  .meter {
+    width: 90px;
+  }
+
+  .hint {
+    bottom: 75px;
+  }
+}/* Sumaiya Photo 1 & 2 - Face Visible */
+.portrait img.zoom-out-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: contain !important;
+    object-position: center center !important;
+    transform: scale(0.95);
+    display: block;
+}
+/* FINAL FIX - SUMAIYA PHOTO 2 */
+
+.portrait-second {
+    width: min(68vw, 280px) !important;
+    height: min(43vh, 360px) !important;
+    padding: 6px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    overflow: hidden !important;
+    flex-shrink: 0 !important;
+}
+
+.portrait-second img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+    object-position: center center !important;
+    transform: none !important;
+    display: block !important;
+    background: #291923 !important;
+}

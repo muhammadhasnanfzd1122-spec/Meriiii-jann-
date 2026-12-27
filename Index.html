@@ -1,0 +1,445 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100a10">
+<title>For My Sumaiya ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="ambient"></div>
+<div class="stars" id="stars"></div>
+
+<main id="book">
+
+<!-- PAGE 1 : INTRO -->
+
+<section class="page cover active">
+
+<p class="kicker">A PRIVATE LITTLE UNIVERSE</p>
+
+<div class="heart">♡</div>
+
+<p class="eyebrow">THERE IS A STORY I WANT YOU TO FEEL</p>
+
+<h1>For my<br><i>Sumaiya.</i></h1>
+
+<p class="intro">
+Not just a website.<br>
+A little piece of my heart, made into pages.
+</p>
+
+<button class="primary" onclick="nextPage()">
+Open your surprise ↗
+</button>
+
+<div class="bottom">
+15 JULY 2023 · AND EVERY DAY AFTER
+</div>
+
+</section>
+
+
+<!-- PAGE 2 : PASSWORD -->
+
+<section class="page lock">
+
+<p class="kicker">BEFORE OUR STORY OPENS</p>
+
+<div class="heart">✧</div>
+
+<p class="eyebrow">ONLY ONE PERSON KNOWS THIS SECRET</p>
+
+<h2>Ek chhota sa<br><i>raaz, meri jaan.</i></h2>
+
+<p class="soft">
+Wahi 4 numbers jo sirf humare is surprise ka darwaza kholenge.
+</p>
+
+<input
+type="password"
+id="pin"
+inputmode="numeric"
+maxlength="4"
+placeholder="••••"
+>
+
+<button class="primary" onclick="unlockStory()">
+Unlock our story ♡
+</button>
+
+<p id="error"></p>
+
+<button class="back" onclick="previousPage()">← Back</button>
+
+</section>
+
+
+<!-- PAGE 3 : OUR BEGINNING -->
+
+<section class="page">
+
+<p class="kicker">CHAPTER 01 — THE BEGINNING</p>
+
+<p class="eyebrow">KUCH KAHANIYAAN BAS DIL MEIN SHURU HOTI HAIN</p>
+
+<h2>
+Ek message...<br>
+<i>aur meri duniya badal gayi.</i>
+</h2>
+
+<p class="copy">
+Sumaiya, shayad aapko woh pal yaad ho, shayad na ho.
+Lekin mere liye woh waqt aaj bhi utna hi khaas hai.
+Ek chhota sa message, aur dil mein ek aisi khushi
+jise main aaj tak sambhaal kar rakhe hue hoon.
+</p>
+
+<div class="date">
+<small>THE DAY IT ALL BEGAN</small>
+<strong>15 <i>July</i> 2023</strong>
+<small>Ek yaad, jo kabhi purani nahi hogi. ♡</small>
+</div>
+
+</section>
+
+
+<!-- PAGE 4 : TIME -->
+
+<section class="page timepage">
+
+<p class="kicker">CHAPTER 02 — THAT ONE MOMENT</p>
+
+<p class="eyebrow">I STILL REMEMBER THE TIME</p>
+
+<div class="time">6:33 <small>PM</small></div>
+
+<h2>Woh shaam,<br><i>woh confession...</i></h2>
+
+<p class="copy">
+Aap BB Pur mein thi, aur aapka woh message aaya tha.
+Phir humne apni feelings confess ki thi.
+Shayad duniya ke liye bas ek normal shaam thi,
+par mere liye woh meri zindagi ke sabse special
+moments mein se ek ban gayi.
+</p>
+
+<p class="eyebrow">SOME MOMENTS NEVER LEAVE THE HEART.</p>
+
+</section>
+
+
+<!-- PAGE 5 : MORE LOVE -->
+
+<section class="page">
+
+<p class="kicker">CHAPTER 03 — AND THEN, MORE LOVE</p>
+
+<div class="heart">♡</div>
+
+<h2>
+Pehle bhi mohabbat thi...<br>
+<i>ab aur badh gayi hai.</i>
+</h2>
+
+<p class="copy">
+Main pehle bhi aapse bahut mohabbat karta tha,
+lekin waqt ke saath ye pyaar aur gehra hota gaya.
+
+Aap meri aadat nahi, meri khushi ka ek bahut
+khoobsurat hissa ban gayi ho.
+
+Har din bas yahi lagta hai ki aap mere paas raho
+aur hum ek doosre ko samajhte rahein.
+</p>
+
+<blockquote>
+Mohabbat sirf kehne ka naam nahi,<br>
+har din ek doosre ko chunne ka naam hai.
+</blockquote>
+
+</section>
+
+
+<!-- PAGE 6 : SUMAIYA PHOTO 1 -->
+
+<section class="page photo">
+
+<p class="kicker">CHAPTER 04 — THE GIRL I ADORE</p>
+
+<p class="eyebrow">MERI NAZRON SE DEKHO KHUD KO</p>
+
+<h2>Meri pyaari<br><i>Sumaiya.</i></h2>
+
+<div class="portrait">
+<img src="photos/Photo1.jpg" alt="Sumaiya" class="zoom-out-photo">
+<blockquote>
+Teri muskurahat ka asar kuch aisa hai,<br>
+udaas dil bhi muskura deta hai.
+</blockquote>
+
+<small class="photo-index">01 / 04</small>
+
+</section>
+
+
+<!-- PAGE 7 : SUMAIYA PHOTO 2 -->
+
+<section class="page photo">
+
+<p class="kicker">CHAPTER 04 — HER LITTLE MAGIC</p>
+
+<p class="eyebrow">KHOOBSURATI KI EK APNI ZUBAAN HOTI HAI</p>
+
+<h2>Bas aap jaisi...<br><i>koi nahi.</i></h2>
+
+< class="portrait">
+<img src="photos/Photo2.jpg" alt="Sumaiya" class="zoom-out-photo">
+
+<blockquote>
+Kuch log khoobsurat hote hain,<br>
+aur kuch tumhari tarah khoobsurati ka matlab.
+</blockquote>
+
+<small class="photo-index">02 / 04</small>
+
+</section>
+
+
+<!-- PAGE 8 : SUMAIYA PHOTO 3 -->
+
+<section class="page photo">
+
+<p class="kicker">CHAPTER 04 — MY FAVOURITE PERSON</p>
+
+<p class="eyebrow">DIL KO JO PASAND HO, WOH KHAAS HOTA HAI</p>
+
+<h2>Meri har dua mein<br><i>aap.</i></h2>
+
+<div class="portrait">
+<img src="photos/Photo3.jpg" alt="Sumaiya">
+</div>
+
+<blockquote>
+Tujh mein kuch toh baat hai,<br>
+jo dil baar-baar tujhe hi chunta hai.
+</blockquote>
+
+<small class="photo-index">03 / 04</small>
+
+</section>
+
+
+<!-- PAGE 9 : SUMAIYA PHOTO 4 -->
+
+<section class="page photo">
+
+<p class="kicker">CHAPTER 04 — MY JAAN</p>
+
+<p class="eyebrow">EK CHEHRA, JO DIL KE QAREEB HAI</p>
+
+<h2>Hazaaron mein bhi<br><i>aap hi.</i></h2>
+
+<div class="portrait">
+<img src="photos/Photo4.jpg" alt="Sumaiya">
+</div>
+
+<blockquote>
+Hazaar chehron mein bhi nazar,<br>
+bas tum par hi thehar jaati hai.
+</blockquote>
+
+<small class="photo-index">04 / 04</small>
+
+</section>
+
+
+<!-- PAGE 10 : COUPLE PHOTO -->
+
+<section class="page couple">
+
+<p class="kicker">CHAPTER 05 — YOU & ME</p>
+
+<p class="eyebrow">MY MOST SPECIAL FRAME</p>
+
+<h2>
+Hum dono...<br>
+<i>meri favourite yaad.</i>
+</h2>
+
+<div class="together">
+<img src="photos/Couple.jpg" alt="Our couple photo">
+</div>
+
+<blockquote>
+Duniya mein jagah bahut hain,<br>
+par sukoon mujhe aapke paas milta hai.
+</blockquote>
+
+<p class="soft">
+Ye tasveer mere liye sirf ek photo nahi.
+Ismein hum hain. ♡
+</p>
+
+</section>
+
+
+<!-- PAGE 11 : DREAM -->
+
+<section class="page">
+
+<p class="kicker">CHAPTER 06 — A DREAM I HOLD CLOSE</p>
+
+<div class="heart">∞</div>
+
+<p class="eyebrow">EK DIN KI EK PYAARI SI YAAD</p>
+
+<h2>
+Woh shaadi wala din...<br>
+<i>jo mera special hoga.</i>
+</h2>
+
+<p class="copy">
+Aapke saath thodi si baat karna,
+kuch photos lena, aur woh bilkul chhoti si kiss...
+
+Shayad kisi aur ke liye chhoti baat ho,
+lekin mere liye woh din bahut hi special hoga.
+
+Main us pal ko apne dil mein hamesha ke liye
+rakhna chahta hoon.
+</p>
+
+<blockquote>
+Kuch khushiyan badi nahi hoti,<br>
+bas apne insaan ke saath hoti hain.
+</blockquote>
+
+</section>
+
+
+<!-- PAGE 12 : LOVE LETTER -->
+
+<section class="page letter">
+
+<p class="kicker">CHAPTER 07 — A LETTER FROM MY HEART</p>
+
+<article>
+
+<small>MERI JAAN, MERI SUMAIYA ♡</small>
+
+<h2>Ek baat kehni thi...<br><i>dil se.</i></h2>
+
+<p>
+Sumaiya aapko pata nhi yaar hai ya nhi par
+hum log ka relationship 15 july 2023 me start
+hua tha.
+</p>
+
+<p>
+Aap BB Pur me thi to aapne shaam me 6:33 pe
+I think msg kiya tha aur wo meri sabse special
+time thi jab humne confess kiya tha.
+</p>
+
+<p>
+Pehle bhi kaafi mohabbat pyaar karta tha
+par ab aur ho gaya hai.
+</p>
+
+<p>
+Aur abhi shaadi me thoda hi par baat karna,
+photo lena aur wo bilkul choti wali kiss —
+sabse special din hoga wo mera.
+</p>
+
+<p>
+Thankyou meri jaan meri life me aane ke liye.
+Main tumhe hadd se zyada pyaar dunga.
+Promise, kabhi hurt nhi karunga.
+Hamesha koshish karunga ki tumhare chehre
+par smile rahe, tumhari izzat karun
+aur tumhe samajh sakun.
+</p>
+
+<p class="ending">
+Love u meri jaan 😘💗<br>
+And miss u sooooo much.
+</p>
+
+<p class="sign">Tumhara, hamesha ♡</p>
+
+</article>
+
+</section>
+
+
+<!-- PAGE 13 : FINAL -->
+
+<section class="page finalpage">
+
+<div class="heart">♡</div>
+
+<p class="eyebrow">THIS IS NOT THE END</p>
+
+<h2>
+Har kal mein,<br>
+<i>bas aapka saath.</i>
+</h2>
+
+<p class="copy">
+Perfect hone ka promise nahi,
+par sachcha rehne ka promise.
+
+Har din pyaar, izzat, patience aur care ke saath
+aapko choose karne ki koshish.
+</p>
+
+<div class="date">
+<small>SUMAIYA ✦ MY FAVOURITE PERSON ✦ ALWAYS</small>
+</div>
+
+<p class="final-line">I love you. So, so much. ❤️</p>
+
+<button class="primary" onclick="restartStory()">
+Read our story again ↻
+</button>
+
+</section>
+
+</main>
+
+
+<!-- NAVIGATION -->
+
+<nav class="controls" id="controls">
+
+<button id="prev" onclick="previousPage()">←</button>
+
+<div class="meter">
+<div class="track">
+<span id="fill"></span>
+</div>
+<small id="count">01 / 13</small>
+</div>
+
+<button id="next" onclick="nextPage()">→</button>
+
+</nav>
+
+<div class="hint" id="hint">
+SWIPE LEFT TO CONTINUE →
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
